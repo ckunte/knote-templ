@@ -12,7 +12,7 @@
   set page(
     paper: "a4",
     margin: (top: 3.5cm),
-    header: align(right, image("/inc/kentlogo.png", width: 3.5cm)),
+    header: align(right, image("kentlogo.png", width: 3.5cm)),
     footer: context {
       set text(size: 8pt)
       line(length: 100%, stroke: 0.5pt + teal)
